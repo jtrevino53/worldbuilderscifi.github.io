@@ -25,7 +25,7 @@ function fadeMusic(){
   const started=performance.now(), from=music.volume;
   function step(now){
     if(!musicEnded)return;
-    const t=Math.min(1,(now-started)/FADE_MS);
+    const t=Math.max(0,Math.min(1,(now-started)/FADE_MS));
     music.volume=from*(1-t);
     if(t<1)fadeFrame=requestAnimationFrame(step);else silenceMusic();
   }
