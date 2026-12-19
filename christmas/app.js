@@ -8,7 +8,7 @@ const scenes = [
  {title:"A Place at the Table",label:"The fifth door",text:"The spirit of Christmas lives wherever we make room for one another.",alt:"Two men share a meal and conversation in a welcoming community dining hall."},
  {title:"Across Generations",label:"The sixth door",text:"We may forget what was beneath the tree, but we'll remember who was around the table.",alt:"A multicultural family celebrates Christmas dinner together."},
  {title:"Peace on Earth",label:"The seventh door",text:"Of all the gifts we could wish for this Christmas, may the greatest be peace on Earth.",alt:"People of many backgrounds hold hands around an illuminated Christmas tree."},
- {title:"Our Christmas Wish",label:"The final door",text:"May the memories of Christmases past bring you comfort, the moments of Christmas present bring you joy, and the promise of Christmases yet to come fill your heart with hope. May there be peace on Earth and kindness in every heart.",alt:"A magnificent snowy garden lit with golden Christmas lights."}
+ {title:"My Christmas Wish",label:"The final door",text:"May the memories of Christmases past bring you comfort, the moments of Christmas present bring you joy, and the promise of Christmases yet to come fill your heart with hope. May there be peace on Earth and kindness in every heart.",alt:"A magnificent snowy garden lit with golden Christmas lights."}
 ];
 const el = id => document.getElementById(id);
 const film=el("film"), still=el("still"), music=el("music"), next=el("next"), back=el("back"), replay=el("replay"), notice=el("notice"), greeting=el("greeting"), canvas=el("sparkles");
