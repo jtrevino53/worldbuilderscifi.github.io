@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#111b20">
 <meta name="description" content="A Christmas journey through memories, kindness, togetherness and hope. A gift from Jesse.">
 <title>The Doors of Christmas</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <main class="experience">
@@ -30,16 +30,19 @@
       <p class="signature hidden" id="signature">With love, from my home to yours.<br>Merry Christmas.<br><span>Jesse</span></p>
     </div>
     <nav class="navigation" aria-label="Christmas experience controls">
-      <button class="secondary" id="back" type="button" disabled><span aria-hidden="true">←</span> Back</button>
+      <button class="secondary hidden" id="back" type="button" disabled><span aria-hidden="true">←</span> Back</button>
       <button id="next" type="button" class="primary">Open the doors <span aria-hidden="true">→</span></button>
-      <button class="secondary" id="replay" type="button" disabled><span aria-hidden="true">↻</span> Replay</button>
+      <button class="secondary" id="auto" type="button">▶ Play the full journey</button>
+      <button class="primary hidden" id="pause" type="button">Ⅱ Pause journey</button>
+      <button class="secondary hidden" id="replay" type="button" disabled><span aria-hidden="true">↻</span> Replay</button>
     </nav>
+    <p id="mode-hint" class="mode-hint">Explore at your own pace, or enjoy the entire journey without clicking.</p>
     <div class="progress" aria-label="Journey progress" id="progress"></div>
     <p id="notice" class="notice" role="status"></p>
   </section>
   <footer>Christmas wishes from Jesse <span aria-hidden="true">·</span> Worldbuilderscifi</footer>
 </main>
 <audio id="music" loop preload="auto" src="assets/music.mp3"></audio>
-<script src="app.js" defer></script>
+<script src="app.js?v=2" defer></script>
 </body>
 </html>

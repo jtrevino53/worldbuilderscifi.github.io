@@ -10,3 +10,9 @@ button{font:inherit;cursor:pointer;color:inherit;border-radius:50px;touch-action
 @media(max-width:600px){.experience{padding:0 12px 24px}.masthead{padding:15px 2px;gap:8px}.brand{font-size:17px;gap:7px;letter-spacing:0}.sound{font-size:12px;padding:8px 10px}.stage{width:100%;border-radius:9px}.story{padding-top:clamp(16px,5vh,60px)}.details{min-height:128px;padding:21px 6px 8px}.navigation{gap:7px;flex-wrap:wrap}.primary{min-width:0;flex:1;padding:12px 13px;font-size:14px}.secondary{padding:12px 13px;font-size:13px}.door span{padding:8px 14px;font-size:13px}.greeting{top:12%;gap:7px}.greeting h2{font-size:clamp(24px,6vw,38px)}}
 @media(max-height:580px) and (min-width:601px){.stage{width:min(100%,calc((100dvh - 170px) * 16 / 9))}.masthead{padding:8px 0}.details{padding:9px 0;min-height:0}h1{font-size:25px;margin-bottom:5px}.navigation{margin:4px}.progress{margin:8px}.experience{padding-bottom:8px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Playback choice and continuous-journey controls */
+.mode-hint{font-size:13px;line-height:1.45;color:var(--muted);margin:6px auto 0;max-width:650px}
+#auto{border-color:#e4c48a80;color:var(--gold);font-weight:600}
+#auto:hover{background:#e4c48a18}
+@media(max-width:600px){#auto{flex:1;min-width:0;white-space:nowrap;font-size:13px;padding:12px 9px}#pause{flex:0 1 auto;min-width:180px}.mode-hint{font-size:12px}}
