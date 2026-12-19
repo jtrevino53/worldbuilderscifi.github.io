@@ -16,3 +16,11 @@ button{font:inherit;cursor:pointer;color:inherit;border-radius:50px;touch-action
 #auto{border-color:#e4c48a80;color:var(--gold);font-weight:600}
 #auto:hover{background:#e4c48a18}
 @media(max-width:600px){#auto{flex:1;min-width:0;white-space:nowrap;font-size:13px;padding:12px 9px}#pause{flex:0 1 auto;min-width:180px}.mode-hint{font-size:12px}}
+
+/* Equal entry choices, grouped together beneath the entrance image */
+.entrance-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:540px;width:100%;gap:12px}
+.entrance-choices .primary{min-width:0;width:100%;min-height:56px;padding:12px 14px;line-height:1.35;white-space:normal}
+.entrance-choices #auto{background:var(--gold);border-color:var(--gold);color:#192226;font-weight:650}
+.entrance-choices #auto:hover{background:#f6dfb2}
+@media(max-width:600px){.entrance-choices{gap:8px}.entrance-choices .primary{font-size:14px;padding:10px 8px;min-height:58px}}
+@media(max-width:340px){.entrance-choices{grid-template-columns:1fr}}

@@ -8,5 +8,5 @@ The videos are optimized for browser delivery and include synchronized Elizabeth
 The selected Suno instrumental plays continuously in a separate audio element. Scene six's
 original dialogue is muted to preserve its intended compassionate message. Each scene holds
 its final frame. Visitors may advance manually or select Play the full journey for
-automatic advancement with a short hold after each scene, plus pause/resume controls. The final animated greeting is implemented
+automatic advancement with a short hold after each scene, plus pause/resume controls. At the end of the final scene, the score fades to silence while the greeting remains visible. The final animated greeting is implemented
 in JavaScript with a reduced-motion fallback. No external web services are needed.
